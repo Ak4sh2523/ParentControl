@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "995503082960",
+    "project_id": "parentcontrollapp-5e99b",
+    "storage_bucket": "parentcontrollapp-5e99b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995503082960:android:d504e1e431a08cc0cdfdd5",
+        "android_client_info": {
+          "package_name": "com.cappriciosec.parentcontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLtnNQ0haOuy4DezjbJ7qe3lN6g2MGnJo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

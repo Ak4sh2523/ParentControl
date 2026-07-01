@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MentalGuard</string>
+    <string name="accessibility_description">Monitors typed text for safety analysis.</string>
+</resources>
